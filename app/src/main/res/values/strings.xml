@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Unit Converter</string>
+    <string name="welcome_title">Convert anything,\nanytime.</string>
+    <string name="search_hint">Search units...</string>
+    <string name="categories_title">Categories</string>
+    <string name="length">Length</string>
+    <string name="weight">Weight</string>
+    <string name="temperature">Temperature</string>
+    <string name="volume">Volume</string>
+    <string name="footer_text">Convert Smart, Learn More!</string>
+</resources>
